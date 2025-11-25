@@ -19,6 +19,6 @@ form.addEventListener("submit", function (event) {
 
   list.appendChild(li);
 
-  input.value = "";
+  input.value = '';
   input.focus();
 });
